@@ -12,7 +12,7 @@ public class Main {
         System.out.println("Porta aberta? ");
         elevadorAtual.exibir_statusPorta();
 
-        /*
+        
         Testes feitos:
         System.out.println("\n--- TESTANDO RESTRIÇÕES DE PORTA ---");
         // Tentar subir com a porta aberta
@@ -40,6 +40,5 @@ public class Main {
         elevadorSocial.subirElevador(); -- > 5
         elevadorSocial.subirElevador();
 
-        */
     }
 }
